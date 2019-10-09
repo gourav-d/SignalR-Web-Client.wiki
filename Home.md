@@ -1,7 +1,7 @@
-Welcome to the SignalR-JS-Client wiki!
+Welcome to the SignalR-Web-Client wiki!
 
 
-Signal R Client Backlog
+SignalR Web Client Backlog
 1. Fix UI, common html element for basic and advance view --Done
 2. Add dynamic text box for request payload --Done
 3. Remove text box feature and content type for request payload 
